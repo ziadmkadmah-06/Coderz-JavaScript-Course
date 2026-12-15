@@ -1,1 +1,48 @@
 
+function scan(code){
+
+    const code=code.trime();
+    const code=8;
+    if(code.length!==8){
+
+    return"invalved forma";
+    }
+ const course=code[0]+code[1];
+ if(course!=="JS"&&course!=="CS")
+ {
+    return "invalved forma";
+ }
+ if(code[2]!=="-"&&code[6]!=="-") {
+
+    return "invalved forma";
+ }
+ const ch1=code[3];
+ const ch2=code[4];
+ const ch3=code[5];
+ if(ch1< "0" || ch1 > "9" ||ch2 < "0" || ch2 > "9" ||ch3< "0" ||ch3 > "9"){
+
+    return "invalved forma";
+ }
+ if(ch1===0&&ch2===0&&ch3===0){
+    return "invalved forma";
+
+
+ }
+ const validation=code[7];
+ if(validation<"0"||validation>"9"){
+     return "invalved forma";
+ }
+ const d1=number(ch1);
+ const d2=number(ch2);
+ const d3=number(ch3);
+ const chackdigit=number(validation);
+ const expected = ((d1 * 1) + (d2 * 2) + (d3 * 3)) % 10;
+   if(chackdigit!==expected){
+
+    return "invalved check";
+   }
+   return "valid";
+   
+
+
+}
