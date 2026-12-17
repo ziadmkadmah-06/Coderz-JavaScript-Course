@@ -1,0 +1,47 @@
+function copyBook(book){
+
+const copiedBooks=[];
+for(let i=0; i<book.length;i++){
+
+    copiedBooks.push(book[i]);
+
+}
+
+
+}
+
+function processLoans(books, requests) { 
+
+ const updateBooks=copyBook(book);
+const boowerd=[];
+const rejected=[];
+for(let i=0;i<requests.length;i++){
+
+    const requestId=request[i];
+    const foundBook=null;
+    for(let j =0;j<updateBooks.length;j++){
+
+        if(updateBooks[j].Id===requestId)
+            foundBook=updateBooks[j];
+        break;
+    }
+    if(!foundBook){
+            rejected.push({Id:requestId,result:"notfound"});
+    }
+            else if(foundBook.copies>0){
+
+                foundBook.copies-=1;
+                boowerd.push(requestId);
+            }
+                else{
+                    rejected.push([Id: requestId, result:"out of stock"]);
+                }
+                const report = processLoans(books, requests);
+console.log(report.books[0].copies); 
+console.log(books[0].copies);
+           
+
+    }
+
+}
+
