@@ -1,0 +1,46 @@
+function SessionStudyBest(durations,availableTime){
+
+if(Array(durations)||durations.length==0||availableTime<0){
+return null;
+
+}
+let bast=null;
+for(let i=0;durations.length;i++)
+{
+    let maniute=0;
+    let count=0;
+    for(let j =i;j<durations.length;j++){
+
+        const nextmaniutes=minutes  +durations[i];
+        if(nextmaniutes<avaliableTime){
+            break;
+
+        }
+        minutes=nextmaniutes;
+        count+=1;
+        const candate={
+            start: i + 1,
+        end: j + 1,
+        count: currentCount,
+        minutes: currentMinutes,
+      };
+        if(best===null){
+
+            best = candidate;
+      } else if (candidate.count > best.count) {
+        best = candidate;
+      } else if (
+        candidate.count === best.count &&
+        candidate.minutes > best.minutes
+      ) {
+        best = candidate;
+      }
+        
+      
+    }
+    console.log(bestStudySession([10, 20, 10, 20], 30))
+    console.log(bestStudySession([20, 20, 60, 5, 5, 5], 40))
+
+console.log(bestStudySession([5, 50, 5], 10))
+}
+}
